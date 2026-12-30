@@ -1,0 +1,47 @@
+.banana-pancakes {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: clamp(1rem, 5vw, 3rem);
+    background: #fff8e9;
+    color: #39291e;
+    font: 1.05rem/1.65 system-ui, sans-serif;
+}
+
+.banana-pancakes h1,
+.banana-pancakes h2 {
+    font-family: Georgia, serif;
+    line-height: 1.15;
+    color: #693a20;
+}
+
+.banana-pancakes h1 {
+    font-size: clamp(2.4rem, 7vw, 4rem);
+    margin: 0 0 1.25rem;
+}
+
+.banana-pancakes img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+}
+
+.banana-pancakes ul {
+    background: #ffedc2;
+    border-left: 0.25rem solid #ac6f23;
+    padding: 1rem 1.5rem 1rem 2.5rem;
+}
+
+.banana-pancakes ol {
+    padding-left: 1.75rem;
+}
+
+.banana-pancakes ol li + li {
+    margin-top: 0.7rem;
+}
+
+.banana-pancakes a,
+.banana-pancakes li::marker {
+    color: #854615;
+    font-weight: bold;
+}
